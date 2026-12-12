@@ -1,4 +1,4 @@
-# Mr. Crabs
+# Mr. Krabs
 
 A modular, crab-morphology hexapod robot for Kenyan farmland, built to weed mechanically and sense soil moisture, with a focus on terrain-adaptive locomotion on muddy ground.
 
